@@ -1,0 +1,1 @@
+# SØLACE ProGuard rules.
